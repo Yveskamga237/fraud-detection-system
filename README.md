@@ -5,10 +5,10 @@ This project is a Python-based fraud detection system that evaluates transaction
 
 ## Features
 - Detects high-risk transactions
-- Evaluates amount, location, and time
+- Evaluates transaction amount, location, and time
 - Provides risk levels (Low, Medium, High)
 - Displays reasons for flagged transactions
-- Includes input validation for user safety
+- Includes input validation for reliability
 
 ## Technologies Used
 - Python
@@ -22,17 +22,16 @@ The system assigns a risk score based on:
 The total score determines the final risk level.
 
 ## How to Run
-```bash
 python main.py
 
 ## Example Output
-Transaction Risk Level: HIGH RISK 🚨  
+Transaction Risk Level: HIGH RISK 
 Reasons:
 - High transaction amount  
 - Unusual location  
 - Unusual transaction time  
 
 ## Future Improvements
-- Add machine learning model  
-- Store transaction history  
-- Build web dashboard
+- Add machine learning model
+- Store transaction history in a database
+- Build a web-based dashboard
